@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kannada-seva-qa-lora"
+version = "0.1.0"
+description = "Hybrid context-grounded and closed-book Kannada Q&A with verifiable refusal using QLoRA."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "pyyaml>=6.0",
+    "sacrebleu>=2.4.0",
+    "matplotlib>=3.8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+app = [
+    "gradio>=5.0.0",
+    "spaces>=0.30.0",
+    "transformers>=4.49.0",
+    "peft>=0.14.0",
+    "accelerate>=1.2.0",
+    "torch>=2.4.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

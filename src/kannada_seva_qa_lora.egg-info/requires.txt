@@ -1,0 +1,14 @@
+pyyaml>=6.0
+sacrebleu>=2.4.0
+matplotlib>=3.8.0
+
+[app]
+gradio>=5.0.0
+spaces>=0.30.0
+transformers>=4.49.0
+peft>=0.14.0
+accelerate>=1.2.0
+torch>=2.4.0
+
+[dev]
+pytest>=8.0.0

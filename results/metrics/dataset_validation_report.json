@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "total_records": 312,
+  "split_counts": {
+    "train": 180,
+    "val": 60,
+    "test": 72
+  },
+  "max_tokens_observed": null,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,25 @@
+passage_group_id,split,scheme,source_title,source_url,snapshot_date,word_count
+pg_gj_train_01,train,gruha_jyothi,Gruha Jyothi Calculation & Ceiling Formula,https://sevasindhugs.karnataka.gov.in,2026-11-30,82
+pg_gj_train_02,train,gruha_jyothi,"Gruha Jyothi Tenants, ESCOMs & Helpline",https://sevasindhugs.karnataka.gov.in,2026-11-30,78
+pg_gj_val_01,val,gruha_jyothi,"Gruha Jyothi Low Usage, New Meters & Commercial Exclusion",https://sevasindhugs.karnataka.gov.in,2026-11-30,72
+pg_gj_test_01,test,gruha_jyothi,Gruha Jyothi Shifting Homes & Bill Scenarios,https://sevasindhugs.karnataka.gov.in,2026-11-30,72
+pg_gl_train_01,train,gruha_lakshmi,"Gruha Lakshmi Eligibility & ₹2,000 DBT",https://sevasindhu.karnataka.gov.in,2026-11-30,67
+pg_gl_train_02,train,gruha_lakshmi,Gruha Lakshmi Exclusions & Mandatory Documents,https://sevasindhu.karnataka.gov.in,2026-11-30,68
+pg_gl_val_01,val,gruha_lakshmi,Gruha Lakshmi Submission Channels & NPCI Mapping,https://sevasindhu.karnataka.gov.in,2026-11-30,53
+pg_gl_test_01,test,gruha_lakshmi,Gruha Lakshmi Joint Family & Tax Exclusion Cases,https://sevasindhu.karnataka.gov.in,2026-11-30,57
+pg_sh_train_01,train,shakti,Shakti Eligible Beneficiaries & State RTCs,https://sevasindhu.karnataka.gov.in,2026-11-30,67
+pg_sh_train_02,train,shakti,Shakti Excluded Buses & Accepted ID Documents,https://sevasindhu.karnataka.gov.in,2026-11-30,61
+pg_sh_val_01,val,shakti,Shakti Interstate Limitation & Smart Cards,https://sevasindhu.karnataka.gov.in,2026-11-30,54
+pg_sh_test_01,test,shakti,"Shakti Airport AC, Rajahamsa & Domicile Proofs",https://sevasindhu.karnataka.gov.in,2026-11-30,61
+pg_ab_train_01,train,anna_bhagya,Anna Bhagya 10 kg Allocation & Ration Card Eligibility,https://sevasindhugs.karnataka.gov.in,2026-11-30,67
+pg_ab_train_02,train,anna_bhagya,Anna Bhagya DBT ₹34/kg Rate & e-KYC Rules,https://sevasindhugs.karnataka.gov.in,2026-11-30,68
+pg_ab_val_01,val,anna_bhagya,Anna Bhagya KYC Suspension & Stock Shifts,https://sevasindhugs.karnataka.gov.in,2026-11-30,57
+pg_ab_test_01,test,anna_bhagya,Anna Bhagya Household Member & APL Boundaries,https://sevasindhugs.karnataka.gov.in,2026-11-30,57
+pg_yn_train_01,train,yuva_nidhi,"Yuva Nidhi Stipend, 180-Day Wait & Domicile",https://sevasindhugs.karnataka.gov.in,2026-11-30,60
+pg_yn_train_02,train,yuva_nidhi,Yuva Nidhi Exclusions & Monthly Self-Declaration,https://sevasindhugs.karnataka.gov.in,2026-11-30,60
+pg_yn_val_01,val,yuva_nidhi,Yuva Nidhi Employment Termination & DBT Channel,https://sevasindhugs.karnataka.gov.in,2026-11-30,48
+pg_yn_test_01,test,yuva_nidhi,"Yuva Nidhi Waiting Period, Degree vs Diploma & Higher Ed",https://sevasindhugs.karnataka.gov.in,2026-11-30,56
+pg_ss_train_01,train,seva_sindhu,Seva Sindhu Unified Portal & Official Contacts,https://sevasindhu.karnataka.gov.in,2026-11-30,62
+pg_ss_train_02,train,seva_sindhu,"Grama One, Karnataka One & Bangalore One Centers",https://koneportal.karnataka.gov.in,2026-11-30,67
+pg_ss_val_01,val,seva_sindhu,Seva Sindhu Login Flow & WhatsApp Helpdesk,https://sevasindhu.karnataka.gov.in,2026-11-30,46
+pg_ss_test_01,test,seva_sindhu,Citizen Center Scope & Zero-Fee Guarantee Filing,https://sevasindhugs.karnataka.gov.in,2026-11-30,54

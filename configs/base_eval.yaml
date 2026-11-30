@@ -1,0 +1,9 @@
+# Baseline evaluation configuration (0-shot and 3-shot)
+model_name: unsloth/gemma-3-4b-it-unsloth-bnb-4bit
+max_seq_length: 1536
+max_new_tokens: 192
+do_sample: false
+repetition_penalty: 1.05
+splits:
+  val: data/splits/val.jsonl
+  test: data/splits/test.jsonl

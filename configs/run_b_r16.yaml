@@ -1,0 +1,29 @@
+# Run B: Balanced QLoRA capacity (r=16)
+run_name: run_b_r16
+model_name: unsloth/gemma-3-4b-it-unsloth-bnb-4bit
+max_seq_length: 1536
+load_in_4bit: true
+seed: 3407
+
+lora:
+  r: 16
+  lora_alpha: 16
+  lora_dropout: 0
+  use_rslora: false
+  finetune_vision_layers: false
+  finetune_language_layers: true
+  finetune_attention_modules: true
+  finetune_mlp_modules: true
+
+training:
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  num_train_epochs: 2
+  learning_rate: 2.0e-4
+  warmup_ratio: 0.05
+  weight_decay: 0.01
+  lr_scheduler_type: cosine
+  optim: adamw_8bit
+  logging_steps: 10
+  eval_steps: 25
+  upsample_hard_refusals: 1.0
